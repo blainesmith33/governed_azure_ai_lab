@@ -1,5 +1,7 @@
 # Governed Azure AI Lab
 
+> **Canonical repository status (2026-12-08):** This branch currently contains documentation only. The described capabilities and proposed deliverables are design targets, not verified implementations in this repository.
+
 **Governed Azure AI Lab**, or **GAAL**, is a free-tier-first Microsoft Azure project for building public proof artifacts around governed AI systems, hybrid local/cloud architecture, cost-controlled cloud operations, and consulting-ready AI infrastructure practices.
 
 GAAL is not a general Azure learning sandbox.
